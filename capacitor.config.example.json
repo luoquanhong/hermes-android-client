@@ -1,0 +1,12 @@
+{
+  "appId": "com.hermes.client",
+  "appName": "Hermes",
+  "webDir": "web",
+  "server": {
+    "allowNavigation": ["YOUR_SERVER_IP", "localhost"],
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

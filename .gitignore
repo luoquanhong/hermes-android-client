@@ -1,0 +1,33 @@
+# === 敏感配置（含真实服务器IP/密钥，禁止提交公开仓库）===
+# 应用运行时配置（前端读这个）
+web/app.config.js
+# Capacitor 构建配置（含服务器IP）
+capacitor.config.json
+# 环境变量
+.env
+.env.*
+*.env
+
+# === 构建产物 ===
+android/app/src/main/assets/public/
+android/app/build/
+android/build/
+android/.gradle/
+node_modules/
+downloads/
+
+# === 临时文件 ===
+*.apk
+*.log
+.DS_Store
+__pycache__/
+
+# Caddy 密码哈希文件
+caddy-auth-*.conf
+
+# Android 安全配置（含服务器IP）
+android/app/src/main/res/xml/network_security_config.xml
+
+# Capacitor 生成的资产（含服务器IP）
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
